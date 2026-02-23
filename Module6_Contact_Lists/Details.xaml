@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Module6_Contact_Lists.Details">
+    <Grid RowDefinitions="Auto, Auto, Auto, Auto, *" Padding="10">
+
+        <Image Grid.Row="0"  x:Name="ContactPhoto" HeightRequest="200"/>
+        <Label Grid.Row="1" x:Name="ContactName"
+        FontSize="Title"/>
+        <Label Grid.Row="2" x:Name="ContactPhoneNumber"
+        FontSize="Medium"/>
+        <Label Grid.Row="3" x:Name="ContactGmail"
+        FontSize="Medium"/>
+        <Label Grid.Row="4" x:Name="ContactDescription"
+        FontSize="Subtitle"/>
+    </Grid>
+</ContentPage>
